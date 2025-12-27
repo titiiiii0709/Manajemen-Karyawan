@@ -1,0 +1,17 @@
+Alur Kerja Aplikasi Manajemen Karyawan
+
+FLOO INTREGA DIGITAL
+
+Aplikasi Manajemen Karyawan FLOO INTREGA DIGITAL merupakan website berbasis Laravel yang dibuat untuk mengelola data karyawan secara sederhana dan terstruktur. Aplikasi ini dirancang sebagai studi kasus penerapan CRUD (Create, Read, Update, Delete) dengan alur penggunaan yang mudah dipahami.
+
+Saat aplikasi diakses, pengguna akan diarahkan ke halaman login. Pada halaman ini, admin harus memasukkan email dan password yang valid. Proses login digunakan untuk membatasi akses aplikasi agar hanya dapat digunakan oleh admin yang terautentikasi.
+
+Setelah login berhasil, admin akan masuk ke halaman dashboard. Dashboard berfungsi sebagai halaman utama yang menampilkan ringkasan jumlah karyawan yang tersimpan di dalam sistem. Dari halaman ini, admin dapat melanjutkan ke halaman pengelolaan data karyawan atau melakukan logout.
+
+Dari dashboard, admin dapat menuju ke halaman Data Karyawan. Halaman ini menampilkan daftar karyawan yang telah terdaftar di sistem, lengkap dengan informasi nama dan jabatan. Pada setiap data karyawan tersedia aksi untuk mengedit dan menghapus data. Di halaman ini juga tersedia tombol untuk menambahkan karyawan baru serta tombol untuk kembali ke dashboard.
+
+Ketika admin memilih menu Tambah Karyawan, sistem akan menampilkan form pengisian data karyawan. Admin dapat mengisi informasi seperti nama, jabatan, email, nomor telepon, dan tanggal masuk. Setelah data diisi, admin dapat menyimpan data ke dalam database atau kembali ke halaman sebelumnya tanpa menyimpan perubahan.
+
+Admin juga dapat melakukan edit data karyawan melalui halaman edit yang menampilkan data lama sehingga dapat diperbarui sesuai kebutuhan. Selain itu, admin dapat menghapus data karyawan dengan konfirmasi terlebih dahulu untuk mencegah kesalahan penghapusan.
+
+Setelah selesai menggunakan aplikasi, admin dapat melakukan logout untuk mengakhiri sesi dan kembali ke halaman login. Secara keseluruhan, alur kerja aplikasi berjalan secara berurutan mulai dari login, dashboard, pengelolaan data karyawan, hingga logout, sehingga memudahkan admin dalam mengelola data karyawan secara efektif.
